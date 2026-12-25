@@ -1,0 +1,12 @@
+{
+  "id": "com.111330.videoprocess",
+  "name": "视频处理工具",
+  "version": "1.0.0",
+  "description": "视频处理工具：截取、合并、压缩、加字幕，用组件市场的 FFmpeg",
+  "author": "111330",
+  "icon": "icon.png",
+  "standalone": true,
+  "main": "main.js",
+  "minAppVersion": "2.13.0",
+  "permissions": ["membership:read", "events:subscribe"]
+}
